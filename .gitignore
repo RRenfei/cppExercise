@@ -1,0 +1,31 @@
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+
+# C++ artifacts
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.ipch
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.vcxproj.user
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
